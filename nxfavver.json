@@ -1,1 +1,1 @@
-{"version": "1.6", "apk": "nxfav16.apk", "notes": "v1.6：修复检查更新失败（跟随跳转+浏览器请求头+时间戳防缓存+失败原因可见）；息屏自动亮屏收藏；下载走高速镜像。"}
+{"version": "1.7", "apk": "https://gh-proxy.com/https://github.com/Houthx/nanxi-apk/releases/download/v1.7/nxfav17.apk", "notes": "v1.7：息屏自动亮屏改为开关（默认关闭，开启时弹窗确认）；检查更新修复（跟随跳转+防缓存+失败原因可见）。"}
