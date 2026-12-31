@@ -1,1 +1,1 @@
-{"version": "1.7", "apk": "https://gh-proxy.com/https://github.com/Houthx/nanxi-apk/releases/download/v1.7/nxfav17.apk", "notes": "v1.7：息屏自动亮屏改为开关（默认关闭，开启时弹窗确认）；检查更新修复（跟随跳转+防缓存+失败原因可见）。"}
+{"version": "1.8", "apk": "https://gh-proxy.com/https://github.com/Houthx/nanxi-apk/releases/download/v1.8/nxfav18.apk", "notes": "v1.8：补上INTERNET联网权限（这就是之前检查更新/下载一直失败的原因）；息屏亮屏开关默认关。"}
